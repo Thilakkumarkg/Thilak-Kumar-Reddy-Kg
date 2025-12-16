@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BlackType</key>
+	<string>human</string>
+	<key>City</key>
+	<string>?</string>
+	<key>Country</key>
+	<string>?</string>
+	<key>Event</key>
+	<string>Casual Game</string>
+	<key>Holding</key>
+	<string>[QBRPP] [BPP]</string>
+	<key>MBCAlternateVoice</key>
+	<string>com.apple.speech.synthesis.voice.Victoria</string>
+	<key>MBCBoardAngle</key>
+	<real>60</real>
+	<key>MBCBoardSpin</key>
+	<real>0.0</real>
+	<key>MBCBoardStyle</key>
+	<string>Wood</string>
+	<key>MBCListenForMoves</key>
+	<true/>
+	<key>MBCMinSearchTime</key>
+	<integer>1</integer>
+	<key>MBCPieceStyle</key>
+	<string>Wood</string>
+	<key>MBCSearchTime</key>
+	<integer>1</integer>
+	<key>MBCShowGameLog</key>
+	<false/>
+	<key>MBCSpeakHumanMoves</key>
+	<false/>
+	<key>MBCSpeakMoves</key>
+	<true/>
+	<key>Moves</key>
+	<string>e2e4
+d7d6
+d2d4
+d8d7
+f1d3
+b7b6
+g1f3
+c8a6
+e1g1
+b6b5
+d1e2
+g8f6
+d4d5
+c7c6
+d5c6
+b8c6
+a2a4
+c6b8
+a4b5
+a6b5
+d3b5
+d7b5
+e2b5
+b8d7
+b5c6
+a8c8
+c6c8
+</string>
+	<key>Position</key>
+	<string>2Q1kb1r/p2npppp/3p1n2/8/4P3/5N2/1PP2PPP/RNB2RK1 b k - 0 14</string>
+	<key>Result</key>
+	<string>1-0</string>
+	<key>StartDate</key>
+	<string>2025.09.29</string>
+	<key>StartTime</key>
+	<string>19:15:40</string>
+	<key>Variant</key>
+	<string>normal</string>
+	<key>White</key>
+	<string>Computer</string>
+	<key>WhiteType</key>
+	<string>program</string>
+</dict>
+</plist>
